@@ -52,4 +52,4 @@ Convolutional Networks](https://arxiv.org/abs/2502.18592), sections 5.1 and
 5.5, tables 2 and 4, figure 8. This independent PyTorch implementation
 follows a GBD adaptation. The plane ordering for multichannel convolutions
 is an implementation choice without author confirmation. The scope excludes
-other graph variants and architectures. Redistribution clearance is pending.
+other graph variants and architectures. The maintainer authorized publication of this independent adaptation. No author implementation or explicit upstream code license was established during the review. No upstream license or additional licensing grant is asserted.
